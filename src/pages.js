@@ -2,6 +2,15 @@
    Berita: tambahkan item baru di PALING ATAS array NEWS. */
 window.NP_PAGES=(function(){
 const NEWS_ID=[
+  {date:"2026-11-23",tag:"Program perumahan",title:"Menteri PKP: Program 3 Juta Rumah capai 1.161.024 unit per 15 November 2026",
+   summary:"Menteri PKP Maruarar Sirait melaporkan capaian Program 3 Juta Rumah tahun 2026 sebanyak 1.161.024 unit hingga 15 November 2026, terdiri dari 551.904 unit pembangunan dan 609.120 unit renovasi. Capaian 2025 tercatat 852.410 unit, sehingga totalnya sejak 2025 menjadi 2.013.434 unit. Laporan disampaikan dalam rapat kerja dengan Baleg DPR tentang penyusunan RUU Perumahan dan Kawasan Permukiman di Jakarta, 23 November 2026. Maruarar memperkirakan capaian hingga akhir tahun bisa mencapai 1,3 juta unit; angka ini masih berupa perkiraan.",
+   source:"Kontan",url:"https://nasional.kontan.co.id/news/menteri-pkp-lapor-program-3-juta-rumah-capai-161-juta-per-15-november-2026"},
+  {date:"2026-11-22",tag:"Kredit",title:"Kenaikan BI Rate dinilai berpotensi menekan kualitas KPR, terutama bunga mengambang",
+   summary:"Kepala Ekonom Permata Bank Josua Pardede menyebut NPL KPR rumah tapak naik dari 3,05% di akhir 2025 menjadi 3,32% pada September 2026. Menurutnya, dampak kenaikan BI Rate menjadi 6% tidak langsung terlihat karena sebagian besar KPR memiliki periode bunga tetap, dan tekanan berpotensi dirasakan debitur bunga mengambang. Bank BTN mencatat penyaluran KPR subsidi Rp20,74 triliun per September 2026, turun 12% (yoy), dengan NPL 1,3%, sedangkan KPR nonsubsidi Rp8,59 triliun, naik 1,7%, dengan NPL 5,1%. BCA mencatat outstanding KPR Rp143,7 triliun.",
+   source:"Kontan",url:"https://keuangan.kontan.co.id/news/kenaikan-bi-rate-bayangi-kualitas-kredit-kpr-perbankan"},
+  {date:"2026-11-19",tag:"Suku bunga",title:"BI Rate naik ke 6%, pengamat: bunga KPR tidak langsung ikut naik",
+   summary:"Setelah BI Rate naik 25 bps menjadi 6% pada RDG 17–18 November 2026, pengamat perbankan Paul Sutaryono menilai kenaikan bunga KPR tidak terjadi seketika, dengan jeda sekitar 3–6 bulan karena bank perlu menghitung ulang biaya dana. Chief Economist BCA David Sumual menyebut bunga KPR bisa saja tidak ikut naik karena persaingan antarbank, kecuali yang bunganya floating. Pengamat perbankan Arianto Muditomo menyarankan debitur bunga mengambang mengecek jadwal peninjauan bunga di akad kredit, karena penyesuaian bisa terjadi pada jadwal tersebut.",
+   source:"detik",url:"https://www.detik.com/properti/berita/d-8759684/bi-rate-naik-jadi-6-suku-bunga-kpr-bakal-langsung-terkerek"},
   {date:"2026-11-18",tag:"Suku bunga",title:"Bank Indonesia naikkan BI Rate 25 bps menjadi 6% pada RDG November 2026",
    summary:"Rapat Dewan Gubernur Bank Indonesia 17–18 November 2026 menaikkan BI Rate sebesar 25 basis poin menjadi 6%. Suku bunga Deposit Facility naik menjadi 5,25% dan Lending Facility menjadi 6,75%. Menurut Gubernur BI Destry Damayanti, kenaikan ini untuk memperkuat stabilisasi nilai tukar rupiah, yang pada 17 November 2026 berada di level 18.245 per dolar AS atau melemah 0,66% dibanding akhir Oktober 2026. BI menyatakan kebijakan makroprudensial longgar akan terus diperkuat untuk meningkatkan pembiayaan ke sektor riil.",
    source:"Katadata",url:"https://katadata.co.id/finansial/keuangan/6afd59031a9e7/rupiah-tertekan-bi-naikkan-suku-bunga-acuan-jadi-6"},
@@ -28,16 +37,7 @@ const NEWS_ID=[
    source:"Kontan",url:"https://nasional.kontan.co.id/news/ekonomi-ri-tumbuh-547-di-kuartal-iii-2026-bps-ungkap-pendorong-utamanya"},
   {date:"2026-11-03",tag:"Rumah subsidi",title:"Penyaluran KPR FLPP 2026 capai 197.048 unit, akad massal disiapkan Desember",
    summary:"BP Tapera mencatat realisasi KPR FLPP mencapai 194.360 unit senilai Rp24,22 triliun hingga 31 Oktober 2026, hampir 54% dari target 360.000 unit tahun ini. Per 2 November angkanya naik menjadi 197.048 unit senilai Rp24,55 triliun. Bank BTN menyalurkan terbanyak (85.341 unit), dan Jawa Barat menjadi provinsi dengan realisasi tertinggi. Akad massal 71.000 unit pada 17 Desember dan 30.000 unit pada 21 Desember sedang disiapkan.",
-   source:"CNBC Indonesia",url:"https://www.cnbcindonesia.com/news/20261103102709-4-781809/2026-kurang-dari-2-bulan-penyaluran-rumah-subsidi-flpp-baru-segini"},
-  {date:"2026-11-02",tag:"Rumah subsidi",title:"Kementerian PKP berencana targetkan KPR FLPP untuk 40 ribu rusun subsidi",
-   summary:"Dirjen Perumahan Perkotaan Kementerian PKP, Sri Haryati, menyebut target penyaluran KPR FLPP untuk 40.000 unit rumah susun. Ini masih berupa rencana dan target. Menurutnya, dalam lima tahun terakhir produksi rusun subsidi di bawah 200 unit. Proyek yang disebut antara lain rusun di Meikarta, hunian TOD Manggarai, dan rusun Alonia Kemayoran 609 unit yang ditargetkan mulai dibangun awal Januari 2027.",
-   source:"ANTARA",url:"https://www.antaranews.com/berita/5827415/pkp-berencana-targetkan-flpp-untuk-40-ribu-rusun-subsidi-baru"},
-  {date:"2026-10-28",tag:"Kredit",title:"Kredit properti tumbuh 16,4% per September 2026, KPR naik tipis",
-   summary:"Menurut data uang beredar Bank Indonesia, kredit properti tumbuh 16,4% (yoy) menjadi Rp1.703,7 triliun pada September 2026, melambat dari 18,3% di bulan sebelumnya. Penyaluran KPR dan KPA justru naik tipis menjadi 4,3% (yoy) dengan nilai Rp863,1 triliun, berlawanan dengan kredit konsumsi lain yang melemah. Kredit konstruksi masih tumbuh 42,3%.",
-   source:"Kontan",url:"https://keuangan.kontan.co.id/news/kredit-properti-tumbuh-164-yoy-september-2026"},
-  {date:"2026-10-27",tag:"Sertifikat",title:"ATR/BPN telah menerbitkan hampir 10 juta sertipikat elektronik",
-   summary:"Kementerian ATR/BPN mencatat 9.774.933 sertipikat elektronik terbit sejak layanan dimulai 4 Desember 2023 hingga Oktober 2026, termasuk hasil alih media dari sertipikat analog. Sepanjang 2026 hingga Oktober tercatat 3.077.397 sertipikat. Sertipikat analog dan elektronik memiliki kekuatan hukum yang sama, dan syarat serta biaya alih media bisa dicek di aplikasi Sentuh Tanahku.",
-   source:"ANTARA",url:"https://jogja.antaranews.com/berita/863327/sejak-diluncurkan-pada-2023-kementerian-atrbpnterbitkan-hampir-10-juta-sertipikat-elektronik"}
+   source:"CNBC Indonesia",url:"https://www.cnbcindonesia.com/news/20261103102709-4-781809/2026-kurang-dari-2-bulan-penyaluran-rumah-subsidi-flpp-baru-segini"}
 ];
 
 const GUIDE_ID=[
@@ -118,42 +118,42 @@ const FAQ_ID=[
 ];
 
 const NEWS_EN=[
+  {date:"2026-11-23",tag:"Housing programme",title:"Housing minister: 3 Million Homes Programme reaches 1,161,024 units as of 15 November 2026",
+   summary:"Minister of Housing and Settlement Areas (PKP) Maruarar Sirait reported that the 3 Million Homes Programme reached 1,161,024 units in 2026 as of 15 November 2026, made up of 551,904 newly built units and 609,120 renovated units. The 2025 total was 852,410 units, bringing the total since 2025 to 2,013,434 units. The report was given at a working meeting with the House Legislation Body (Baleg) on drafting the Housing and Settlement Areas Bill in Jakarta on 23 November 2026. Maruarar estimated the total could reach 1.3 million units by the end of the year; this figure is still an estimate.",
+   source:"Kontan",url:NEWS_ID[0].url},
+  {date:"2026-11-22",tag:"Credit",title:"BI Rate hike seen as a potential strain on mortgage quality, especially floating rates",
+   summary:"Permata Bank Chief Economist Josua Pardede said the NPL ratio for landed-house mortgages rose from 3.05% at the end of 2025 to 3.32% in September 2026. In his view, the impact of the BI Rate rise to 6% will not be seen immediately because most mortgages have a fixed-rate period, and pressure could be felt by floating-rate borrowers. Bank BTN recorded subsidised mortgage disbursement of Rp20.74 trillion as of September 2026, down 12% (yoy), with an NPL of 1.3%, while non-subsidised mortgages reached Rp8.59 trillion, up 1.7%, with an NPL of 5.1%. BCA recorded outstanding mortgages of Rp143.7 trillion.",
+   source:"Kontan",url:NEWS_ID[1].url},
+  {date:"2026-11-19",tag:"Interest rates",title:"BI Rate rises to 6%, analysts say mortgage rates will not rise immediately",
+   summary:"After the BI Rate rose 25 bps to 6% at the 17–18 November 2026 Board of Governors meeting, banking analyst Paul Sutaryono said mortgage rate increases will not happen instantly, with a lag of about 3–6 months as banks recalculate their cost of funds. BCA Chief Economist David Sumual said mortgage rates might not rise at all because of competition between banks, except for floating rates. Banking analyst Arianto Muditomo advised floating-rate borrowers to check the rate review schedule in their loan agreement, as adjustments can take place on that schedule.",
+   source:"detik",url:NEWS_ID[2].url},
   {date:"2026-11-18",tag:"Interest rates",title:"Bank Indonesia raises the BI Rate by 25 bps to 6% in November 2026",
    summary:"Bank Indonesia's Board of Governors meeting on 17–18 November 2026 raised the BI Rate by 25 basis points to 6%. The Deposit Facility rate rose to 5.25% and the Lending Facility rate to 6.75%. According to BI Governor Destry Damayanti, the hike is meant to strengthen the stability of the rupiah, which stood at 18,245 per US dollar on 17 November 2026, 0.66% weaker than at the end of October 2026. BI said its loose macroprudential policy will continue to be strengthened to increase financing to the real sector.",
-   source:"Katadata",url:NEWS_ID[0].url},
+   source:"Katadata",url:NEWS_ID[3].url},
   {date:"2026-11-11",tag:"Subsidised housing",title:"Housing minister targets 271,000 subsidised home sales in 2026",
    summary:"Minister of Housing and Settlement Areas (PKP) Maruarar Sirait is targeting subsidised home sales of 271,000 units in 2026. He said sales had reached about 200,000 units as of 11 November 2026, and a mass signing of at least 71,000 homes is planned for 17 December 2026. He also said about Rp30 trillion in KUR housing credit had been disbursed as of 10 November 2026, with BRI the largest lender (Rp13 trillion) and Central Java the top province (Rp6.7 trillion). The 271,000-unit target and the mass signing are still plans.",
-   source:"Katadata",url:NEWS_ID[1].url},
+   source:"Katadata",url:NEWS_ID[4].url},
   {date:"2026-11-15",tag:"Land",title:"ATR/BPN: 35,294 land cases resolved, 100 of 120 land-mafia target operations in 2026 completed",
    summary:"The Ministry of Agrarian Affairs and Spatial Planning (ATR/BPN) recorded more than 58,000 land cases over almost the past 12 years, of which 35,294 had been resolved as of 3 November 2026. The 2026 caseload consists of 21,000 cases carried over from previous years and 3,392 new cases, with 1,164 resolved. Of 120 land-mafia target operations in 2026, 100 have been completed, and assets worth about Rp5.286 trillion were saved. The figures were presented at a coordination meeting on land crime handling in Jakarta on 12 November 2026.",
-   source:"ANTARA",url:NEWS_ID[2].url},
+   source:"ANTARA",url:NEWS_ID[5].url},
   {date:"2026-11-15",tag:"IKN",title:"Construction of IKN's legislative and judicial areas reaches 25–32 percent",
    summary:"The IKN Authority recorded average physical progress of 25.40% in the legislative area and 32.83% in the judicial area. Road construction in the two areas is moving faster, at 41.49% and 46.69%. Chinese investor PT Star Bright International Investment began building at KIPP 1B in July 2026, with an investment value of Rp1.25 trillion. Construction follows Presidential Regulation No. 79 of 2025 on Phase II of IKN development for 2025–2029.",
-   source:"ANTARA",url:NEWS_ID[3].url},
+   source:"ANTARA",url:NEWS_ID[6].url},
   {date:"2026-11-11",tag:"Credit",title:"Government sets aside Rp30 trillion in housing credit for 2027",
    summary:"Coordinating Minister for Economic Affairs Airlangga Hartarto said the government is preparing a housing credit allocation of Rp30 trillion for 2027, which could still be raised in the second half of 2027. The figure is part of a 2027 program credit disbursement target of Rp386.9 trillion, including KUR of Rp325 trillion, up from Rp295 trillion in 2026. The targets were announced after a KUR policy committee coordination meeting in Jakarta on 11 November 2026.",
-   source:"Katadata",url:NEWS_ID[4].url},
+   source:"Katadata",url:NEWS_ID[7].url},
   {date:"2026-11-06",tag:"House prices",title:"BI survey: primary house prices up 0.58% in Q3 2026, sales down 8.43%",
    summary:"Bank Indonesia's Residential Property Price Survey recorded 0.58% (yoy) growth in the primary-market residential price index in Q3 2026, slowing from 0.69% in Q2. Primary home sales contracted 8.43% (yoy) and fell across all house types. Only small houses saw faster price growth, at 0.55% from 0.49%. Mortgages remained the main purchase scheme with a 70.68% share, while developers relied on internal funds for 73.94% of their financing needs.",
-   source:"ANTARA",url:NEWS_ID[5].url},
+   source:"ANTARA",url:NEWS_ID[8].url},
   {date:"2026-11-06",tag:"Jakarta",title:"REI: only about 116 Jakarta apartment units sold in Q3 2026",
    summary:"Bambang Ekajaya, Deputy Chairman of the Indonesian Real Estate Association (REI), said that according to the latest survey only about 116 apartment units in Jakarta were absorbed by the market in Q3 2026. He estimated unsold apartment stock in Jakarta at 20,000 to 25,000 units, with the upper and premium segments the weakest. REI has proposed incentives such as government-borne VAT, a BPHTB exemption and relief on service charges (IPL). These are still association proposals, not government policy.",
-   source:"Kontan",url:NEWS_ID[6].url},
+   source:"Kontan",url:NEWS_ID[9].url},
   {date:"2026-11-05",tag:"Economy",title:"Statistics Indonesia: the economy grew 5.47% in Q3 2026",
    summary:"Statistics Indonesia (BPS) recorded 5.47% (yoy) economic growth in Q3 2026 and 1.59% on the previous quarter, with cumulative growth of 5.45%. BPS Deputy for Balance Sheets and Statistical Analysis M Edy Mahmud said government capital spending on construction rose 63.65% (yoy), while domestic and foreign investment realisation grew 7.59%.",
-   source:"Kontan",url:NEWS_ID[7].url},
+   source:"Kontan",url:NEWS_ID[10].url},
   {date:"2026-11-03",tag:"Subsidised housing",title:"FLPP subsidised mortgages reach 197,048 units in 2026, mass signings planned for December",
    summary:"BP Tapera recorded 194,360 FLPP mortgages worth Rp24.22 trillion as of 31 October 2026, nearly 54% of this year's 360,000-unit target. By 2 November the figure had risen to 197,048 units worth Rp24.55 trillion. Bank BTN disbursed the most (85,341 units), and West Java recorded the highest total of any province. Mass signings of 71,000 units on 17 December and 30,000 units on 21 December are being prepared.",
-   source:"CNBC Indonesia",url:NEWS_ID[8].url},
-  {date:"2026-11-02",tag:"Subsidised housing",title:"Housing ministry plans to target FLPP mortgages for 40,000 subsidised apartments",
-   summary:"Sri Haryati, Director General of Urban Housing at the Ministry of Housing and Settlement Areas (PKP), said the target is FLPP mortgage disbursement for 40,000 apartment units. This is still a plan and a target. She said subsidised apartment output over the past five years was under 200 units. Projects named include apartments at Meikarta, TOD housing at Manggarai, and the 609-unit Alonia Kemayoran apartments, with construction targeted to start in early January 2027.",
-   source:"ANTARA",url:NEWS_ID[9].url},
-  {date:"2026-10-28",tag:"Credit",title:"Property lending grew 16.4% in September 2026, mortgages edged up",
-   summary:"According to Bank Indonesia's money supply data, property lending grew 16.4% (yoy) to Rp1,703.7 trillion in September 2026, slowing from 18.3% the month before. House and apartment mortgages rose slightly to 4.3% (yoy) at Rp863.1 trillion, against the trend of weaker consumer lending. Construction lending still grew 42.3%.",
-   source:"Kontan",url:NEWS_ID[10].url},
-  {date:"2026-10-27",tag:"Land titles",title:"ATR/BPN has issued nearly 10 million electronic land certificates",
-   summary:"The Ministry of Agrarian Affairs and Spatial Planning (ATR/BPN) recorded 9,774,933 electronic certificates issued from the service launch on 4 December 2023 to October 2026, including analog certificates converted to electronic form. From January to October 2026, 3,077,397 were issued. Analog and electronic certificates have the same legal force, and conversion requirements and fees can be checked in the Sentuh Tanahku app.",
-   source:"ANTARA",url:NEWS_ID[11].url}
+   source:"CNBC Indonesia",url:NEWS_ID[11].url}
 ];
 const GUIDE_EN=[
  {id:"sertifikat",title:"Know the types of land title",html:`
