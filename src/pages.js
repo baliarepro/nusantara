@@ -2,6 +2,15 @@
    Berita: tambahkan item baru di PALING ATAS array NEWS. */
 window.NP_PAGES=(function(){
 const NEWS_ID=[
+  {date:"2026-12-03",tag:"Infrastruktur",title:"Presiden Prabowo umumkan rencana lima kota cerdas baru senilai hingga US$50 miliar",
+   summary:"Presiden Prabowo Subianto mengumumkan rencana pembangunan lima kota cerdas (smart city) baru dengan total investasi hingga US$50 miliar dalam New Asia Forum 2026 di Nusa Dua, Bali, 3 Desember 2026. Setiap kota direncanakan memiliki 100.000 hingga 300.000 unit hunian terjangkau dalam kawasan campuran untuk kalangan menengah hingga atas. Groundbreaking tiga kota pertama ditargetkan mulai Maret 2027, berlokasi di Subang dan Walini (Jawa Barat) serta Batang (Jawa Tengah). Ini masih berupa rencana dan target pemerintah, dan dua lokasi lainnya belum disebutkan.",
+   source:"Sekretariat Kabinet",url:"https://setkab.go.id/en/president-prabowo-prepares-smart-cities-integrated-with-industrial-and-manufacturing-zones/"},
+  {date:"2026-12-03",tag:"Program perumahan",title:"Kemendagri: 9,29 juta rumah tangga belum memiliki rumah, PBG terbit untuk 466.776 unit",
+   summary:"Dalam Bangda Housing Expo 2026 yang digelar Kementerian Dalam Negeri di Jakarta, dipaparkan data Susenas Maret 2026: 9,29 juta rumah tangga (12,39%) belum memiliki rumah dan 18,01 juta rumah tangga (24,03%) memiliki masalah kelayakan huni rumahnya. Per 19 November 2026, PBG telah diterbitkan untuk 466.776 unit rumah, terdiri atas 171.346 unit untuk MBR dan 295.430 unit non-MBR. Dukungan APBD 2026 untuk Program 3 Juta Rumah mencapai Rp12,70 triliun. Dukungan bagi MBR mencakup KPR FLPP, bantuan uang muka (SBUM), insentif PPN, pembebasan BPHTB, dan pembebasan retribusi PBG.",
+   source:"ANTARA",url:"https://www.antaranews.com/berita/5896767/kemendagri-perluas-akses-kepemilikan-rumah-lewat-housing-expo"},
+  {date:"2026-11-26",tag:"Suku bunga",title:"Bank Mandiri naikkan bunga KPR nasabah terpilih, pertumbuhan KPR melambat ke 4,28%",
+   summary:"Berdasarkan pengumuman di laman resminya, Bank Mandiri menaikkan suku bunga KPR dan kredit multiguna sebesar 50 bps bagi nasabah terpilih yang belum menerima kenaikan 10 bps pada 2026, dan 40 bps bagi debitur yang sudah menerimanya. Laporan analisis uang beredar BI mencatat pertumbuhan KPR hingga Oktober 2026 hanya 4,28% (yoy), melambat dari 4,34% pada bulan sebelumnya. Sepanjang 2026, BI Rate sudah naik 125 bps menjadi 6%. Pengamat perbankan Paul Sutaryono menyebut perubahan suku bunga acuan biasanya tertransmisi ke bunga kredit dalam 3–6 bulan, sementara Presiden Direktur Bank Ina Perdana Henry Koenaifi menilai bunga KPR sulit dinaikkan karena persaingan ketat.",
+   source:"Kontan",url:"https://keuangan.kontan.co.id/news/bunga-kpr-bank-bersiap-naik-menyusul-kenaikan-bi-rate"},
   {date:"2026-11-23",tag:"Program perumahan",title:"Menteri PKP: Program 3 Juta Rumah capai 1.161.024 unit per 15 November 2026",
    summary:"Menteri PKP Maruarar Sirait melaporkan capaian Program 3 Juta Rumah tahun 2026 sebanyak 1.161.024 unit hingga 15 November 2026, terdiri dari 551.904 unit pembangunan dan 609.120 unit renovasi. Capaian 2025 tercatat 852.410 unit, sehingga totalnya sejak 2025 menjadi 2.013.434 unit. Laporan disampaikan dalam rapat kerja dengan Baleg DPR tentang penyusunan RUU Perumahan dan Kawasan Permukiman di Jakarta, 23 November 2026. Maruarar memperkirakan capaian hingga akhir tahun bisa mencapai 1,3 juta unit; angka ini masih berupa perkiraan.",
    source:"Kontan",url:"https://nasional.kontan.co.id/news/menteri-pkp-lapor-program-3-juta-rumah-capai-161-juta-per-15-november-2026"},
@@ -28,16 +37,7 @@ const NEWS_ID=[
    source:"Katadata",url:"https://katadata.co.id/finansial/keuangan/6af4240084155/pemerintah-tetapkan-target-penyaluran-kredit-program-2027-rp-386-9-triliun"},
   {date:"2026-11-06",tag:"Harga rumah",title:"Survei BI: harga rumah primer naik 0,58% di kuartal III 2026, penjualan turun 8,43%",
    summary:"Survei Harga Properti Residensial Bank Indonesia mencatat Indeks Harga Properti Residensial di pasar primer tumbuh 0,58% (yoy) pada kuartal III 2026, melambat dari 0,69% di kuartal II. Penjualan rumah primer terkontraksi 8,43% (yoy) dan turun di semua tipe. Hanya rumah tipe kecil yang harganya tumbuh lebih cepat, yaitu 0,55% dari 0,49%. KPR masih menjadi skema pembelian utama dengan porsi 70,68%, sementara pengembang mengandalkan dana internal untuk 73,94% kebutuhan pembiayaan.",
-   source:"ANTARA",url:"https://www.antaranews.com/berita/5836051/survei-bi-harga-properti-residensial-kuartal-iii-2026-tumbuh-terbatas"},
-  {date:"2026-11-06",tag:"Jakarta",title:"REI: hanya sekitar 116 unit apartemen Jakarta terserap di kuartal III 2026",
-   summary:"Wakil Ketua Umum DPP REI Bambang Ekajaya menyebut, menurut survei terakhir, hanya sekitar 116 unit apartemen di Jakarta terserap pasar selama kuartal III 2026. Ia memperkirakan stok apartemen belum terjual di DKI Jakarta mencapai 20.000 hingga 25.000 unit, dengan segmen atas dan premium paling lesu. REI mengusulkan insentif seperti PPN DTP, pembebasan BPHTB, dan keringanan IPL. Ini masih berupa usulan asosiasi, bukan kebijakan pemerintah.",
-   source:"Kontan",url:"https://industri.kontan.co.id/news/penjualan-apartemen-jakarta-lesu-hanya-116-unit-terserap-pada-kuartal-iii-2026"},
-  {date:"2026-11-05",tag:"Ekonomi",title:"BPS: ekonomi Indonesia tumbuh 5,47% di kuartal III 2026",
-   summary:"Badan Pusat Statistik mencatat ekonomi Indonesia tumbuh 5,47% (yoy) pada kuartal III 2026 dan 1,59% dibanding kuartal sebelumnya, dengan pertumbuhan kumulatif 5,45%. Deputi Bidang Neraca dan Analisis Statistik BPS M Edy Mahmud menyebut belanja modal pemerintah untuk konstruksi naik 63,65% (yoy), sementara realisasi investasi PMDN dan PMA tumbuh 7,59%.",
-   source:"Kontan",url:"https://nasional.kontan.co.id/news/ekonomi-ri-tumbuh-547-di-kuartal-iii-2026-bps-ungkap-pendorong-utamanya"},
-  {date:"2026-11-03",tag:"Rumah subsidi",title:"Penyaluran KPR FLPP 2026 capai 197.048 unit, akad massal disiapkan Desember",
-   summary:"BP Tapera mencatat realisasi KPR FLPP mencapai 194.360 unit senilai Rp24,22 triliun hingga 31 Oktober 2026, hampir 54% dari target 360.000 unit tahun ini. Per 2 November angkanya naik menjadi 197.048 unit senilai Rp24,55 triliun. Bank BTN menyalurkan terbanyak (85.341 unit), dan Jawa Barat menjadi provinsi dengan realisasi tertinggi. Akad massal 71.000 unit pada 17 Desember dan 30.000 unit pada 21 Desember sedang disiapkan.",
-   source:"CNBC Indonesia",url:"https://www.cnbcindonesia.com/news/20261103102709-4-781809/2026-kurang-dari-2-bulan-penyaluran-rumah-subsidi-flpp-baru-segini"}
+   source:"ANTARA",url:"https://www.antaranews.com/berita/5836051/survei-bi-harga-properti-residensial-kuartal-iii-2026-tumbuh-terbatas"}
 ];
 
 const GUIDE_ID=[
@@ -118,42 +118,42 @@ const FAQ_ID=[
 ];
 
 const NEWS_EN=[
+  {date:"2026-12-03",tag:"Infrastructure",title:"President Prabowo announces plans for five new smart cities worth up to US$50 billion",
+   summary:"President Prabowo Subianto announced plans to build five new smart cities with total investment of up to US$50 billion at the New Asia Forum 2026 in Nusa Dua, Bali, on 3 December 2026. Each city is planned to have 100,000 to 300,000 affordable housing units in mixed-use areas for middle- to upper-income residents. Groundbreaking for the first three cities is targeted to begin in March 2027, in Subang and Walini (West Java) and Batang (Central Java). These are still government plans and targets, and the other two locations have not been named.",
+   source:"Cabinet Secretariat",url:NEWS_ID[0].url},
+  {date:"2026-12-03",tag:"Housing programme",title:"Home Affairs Ministry: 9.29 million households do not own a home, building permits issued for 466,776 units",
+   summary:"At the Bangda Housing Expo 2026 held by the Ministry of Home Affairs in Jakarta, data from the March 2026 National Socioeconomic Survey (Susenas) were presented: 9.29 million households (12.39%) do not own a home, and 18.01 million households (24.03%) have habitability problems with their home. As of 19 November 2026, building approvals (PBG) had been issued for 466,776 housing units, made up of 171,346 units for low-income households (MBR) and 295,430 non-MBR units. Regional budget (APBD) support for the 3 Million Homes Programme in 2026 totals Rp12.70 trillion. Support for MBR includes FLPP mortgages, down-payment assistance (SBUM), VAT incentives, a BPHTB exemption and an exemption from PBG fees.",
+   source:"ANTARA",url:NEWS_ID[1].url},
+  {date:"2026-11-26",tag:"Interest rates",title:"Bank Mandiri raises mortgage rates for selected customers as mortgage growth slows to 4.28%",
+   summary:"According to an announcement on its official website, Bank Mandiri raised rates on mortgages and multipurpose loans by 50 bps for selected customers who had not received a 10 bps increase in 2026, and by 40 bps for borrowers who had. Bank Indonesia's money supply analysis report recorded mortgage growth of only 4.28% (yoy) through October 2026, slowing from 4.34% the previous month. The BI Rate has risen 125 bps to 6% over 2026. Banking analyst Paul Sutaryono said benchmark rate changes usually pass through to lending rates within 3–6 months, while Bank Ina Perdana President Director Henry Koenaifi said mortgage rates are hard to raise because competition is intense.",
+   source:"Kontan",url:NEWS_ID[2].url},
   {date:"2026-11-23",tag:"Housing programme",title:"Housing minister: 3 Million Homes Programme reaches 1,161,024 units as of 15 November 2026",
    summary:"Minister of Housing and Settlement Areas (PKP) Maruarar Sirait reported that the 3 Million Homes Programme reached 1,161,024 units in 2026 as of 15 November 2026, made up of 551,904 newly built units and 609,120 renovated units. The 2025 total was 852,410 units, bringing the total since 2025 to 2,013,434 units. The report was given at a working meeting with the House Legislation Body (Baleg) on drafting the Housing and Settlement Areas Bill in Jakarta on 23 November 2026. Maruarar estimated the total could reach 1.3 million units by the end of the year; this figure is still an estimate.",
-   source:"Kontan",url:NEWS_ID[0].url},
+   source:"Kontan",url:NEWS_ID[3].url},
   {date:"2026-11-22",tag:"Credit",title:"BI Rate hike seen as a potential strain on mortgage quality, especially floating rates",
    summary:"Permata Bank Chief Economist Josua Pardede said the NPL ratio for landed-house mortgages rose from 3.05% at the end of 2025 to 3.32% in September 2026. In his view, the impact of the BI Rate rise to 6% will not be seen immediately because most mortgages have a fixed-rate period, and pressure could be felt by floating-rate borrowers. Bank BTN recorded subsidised mortgage disbursement of Rp20.74 trillion as of September 2026, down 12% (yoy), with an NPL of 1.3%, while non-subsidised mortgages reached Rp8.59 trillion, up 1.7%, with an NPL of 5.1%. BCA recorded outstanding mortgages of Rp143.7 trillion.",
-   source:"Kontan",url:NEWS_ID[1].url},
+   source:"Kontan",url:NEWS_ID[4].url},
   {date:"2026-11-19",tag:"Interest rates",title:"BI Rate rises to 6%, analysts say mortgage rates will not rise immediately",
    summary:"After the BI Rate rose 25 bps to 6% at the 17–18 November 2026 Board of Governors meeting, banking analyst Paul Sutaryono said mortgage rate increases will not happen instantly, with a lag of about 3–6 months as banks recalculate their cost of funds. BCA Chief Economist David Sumual said mortgage rates might not rise at all because of competition between banks, except for floating rates. Banking analyst Arianto Muditomo advised floating-rate borrowers to check the rate review schedule in their loan agreement, as adjustments can take place on that schedule.",
-   source:"detik",url:NEWS_ID[2].url},
+   source:"detik",url:NEWS_ID[5].url},
   {date:"2026-11-18",tag:"Interest rates",title:"Bank Indonesia raises the BI Rate by 25 bps to 6% in November 2026",
    summary:"Bank Indonesia's Board of Governors meeting on 17–18 November 2026 raised the BI Rate by 25 basis points to 6%. The Deposit Facility rate rose to 5.25% and the Lending Facility rate to 6.75%. According to BI Governor Destry Damayanti, the hike is meant to strengthen the stability of the rupiah, which stood at 18,245 per US dollar on 17 November 2026, 0.66% weaker than at the end of October 2026. BI said its loose macroprudential policy will continue to be strengthened to increase financing to the real sector.",
-   source:"Katadata",url:NEWS_ID[3].url},
+   source:"Katadata",url:NEWS_ID[6].url},
   {date:"2026-11-11",tag:"Subsidised housing",title:"Housing minister targets 271,000 subsidised home sales in 2026",
    summary:"Minister of Housing and Settlement Areas (PKP) Maruarar Sirait is targeting subsidised home sales of 271,000 units in 2026. He said sales had reached about 200,000 units as of 11 November 2026, and a mass signing of at least 71,000 homes is planned for 17 December 2026. He also said about Rp30 trillion in KUR housing credit had been disbursed as of 10 November 2026, with BRI the largest lender (Rp13 trillion) and Central Java the top province (Rp6.7 trillion). The 271,000-unit target and the mass signing are still plans.",
-   source:"Katadata",url:NEWS_ID[4].url},
+   source:"Katadata",url:NEWS_ID[7].url},
   {date:"2026-11-15",tag:"Land",title:"ATR/BPN: 35,294 land cases resolved, 100 of 120 land-mafia target operations in 2026 completed",
    summary:"The Ministry of Agrarian Affairs and Spatial Planning (ATR/BPN) recorded more than 58,000 land cases over almost the past 12 years, of which 35,294 had been resolved as of 3 November 2026. The 2026 caseload consists of 21,000 cases carried over from previous years and 3,392 new cases, with 1,164 resolved. Of 120 land-mafia target operations in 2026, 100 have been completed, and assets worth about Rp5.286 trillion were saved. The figures were presented at a coordination meeting on land crime handling in Jakarta on 12 November 2026.",
-   source:"ANTARA",url:NEWS_ID[5].url},
+   source:"ANTARA",url:NEWS_ID[8].url},
   {date:"2026-11-15",tag:"IKN",title:"Construction of IKN's legislative and judicial areas reaches 25–32 percent",
    summary:"The IKN Authority recorded average physical progress of 25.40% in the legislative area and 32.83% in the judicial area. Road construction in the two areas is moving faster, at 41.49% and 46.69%. Chinese investor PT Star Bright International Investment began building at KIPP 1B in July 2026, with an investment value of Rp1.25 trillion. Construction follows Presidential Regulation No. 79 of 2025 on Phase II of IKN development for 2025–2029.",
-   source:"ANTARA",url:NEWS_ID[6].url},
+   source:"ANTARA",url:NEWS_ID[9].url},
   {date:"2026-11-11",tag:"Credit",title:"Government sets aside Rp30 trillion in housing credit for 2027",
    summary:"Coordinating Minister for Economic Affairs Airlangga Hartarto said the government is preparing a housing credit allocation of Rp30 trillion for 2027, which could still be raised in the second half of 2027. The figure is part of a 2027 program credit disbursement target of Rp386.9 trillion, including KUR of Rp325 trillion, up from Rp295 trillion in 2026. The targets were announced after a KUR policy committee coordination meeting in Jakarta on 11 November 2026.",
-   source:"Katadata",url:NEWS_ID[7].url},
+   source:"Katadata",url:NEWS_ID[10].url},
   {date:"2026-11-06",tag:"House prices",title:"BI survey: primary house prices up 0.58% in Q3 2026, sales down 8.43%",
    summary:"Bank Indonesia's Residential Property Price Survey recorded 0.58% (yoy) growth in the primary-market residential price index in Q3 2026, slowing from 0.69% in Q2. Primary home sales contracted 8.43% (yoy) and fell across all house types. Only small houses saw faster price growth, at 0.55% from 0.49%. Mortgages remained the main purchase scheme with a 70.68% share, while developers relied on internal funds for 73.94% of their financing needs.",
-   source:"ANTARA",url:NEWS_ID[8].url},
-  {date:"2026-11-06",tag:"Jakarta",title:"REI: only about 116 Jakarta apartment units sold in Q3 2026",
-   summary:"Bambang Ekajaya, Deputy Chairman of the Indonesian Real Estate Association (REI), said that according to the latest survey only about 116 apartment units in Jakarta were absorbed by the market in Q3 2026. He estimated unsold apartment stock in Jakarta at 20,000 to 25,000 units, with the upper and premium segments the weakest. REI has proposed incentives such as government-borne VAT, a BPHTB exemption and relief on service charges (IPL). These are still association proposals, not government policy.",
-   source:"Kontan",url:NEWS_ID[9].url},
-  {date:"2026-11-05",tag:"Economy",title:"Statistics Indonesia: the economy grew 5.47% in Q3 2026",
-   summary:"Statistics Indonesia (BPS) recorded 5.47% (yoy) economic growth in Q3 2026 and 1.59% on the previous quarter, with cumulative growth of 5.45%. BPS Deputy for Balance Sheets and Statistical Analysis M Edy Mahmud said government capital spending on construction rose 63.65% (yoy), while domestic and foreign investment realisation grew 7.59%.",
-   source:"Kontan",url:NEWS_ID[10].url},
-  {date:"2026-11-03",tag:"Subsidised housing",title:"FLPP subsidised mortgages reach 197,048 units in 2026, mass signings planned for December",
-   summary:"BP Tapera recorded 194,360 FLPP mortgages worth Rp24.22 trillion as of 31 October 2026, nearly 54% of this year's 360,000-unit target. By 2 November the figure had risen to 197,048 units worth Rp24.55 trillion. Bank BTN disbursed the most (85,341 units), and West Java recorded the highest total of any province. Mass signings of 71,000 units on 17 December and 30,000 units on 21 December are being prepared.",
-   source:"CNBC Indonesia",url:NEWS_ID[11].url}
+   source:"ANTARA",url:NEWS_ID[11].url}
 ];
 const GUIDE_EN=[
  {id:"sertifikat",title:"Know the types of land title",html:`
